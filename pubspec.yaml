@@ -1,0 +1,58 @@
+name: kavach
+description: Autonomous urban safety mesh
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase / FlutterFire
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_database: ^10.4.0
+  firebase_messaging: ^14.7.9
+  firebase_storage: ^11.6.0
+
+  # Maps & Location
+  google_maps_flutter: ^2.5.3
+  geolocator: ^11.0.0
+
+  # Sensors (on-device behavioral agent)
+  sensors_plus: ^4.0.2
+
+  # Networking
+  dio: ^5.4.0
+
+  # AI
+  google_generative_ai: ^0.4.3
+
+  # State management (Google-recommended)
+  provider: ^6.1.1
+
+  # Geohash
+  dart_geohash: ^1.0.2
+
+  # Crypto (evidence hashing)
+  crypto: ^3.0.3
+
+  # Background service (behavioral agent)
+  flutter_background_service: ^5.0.5
+
+  # Local notifications (FCM foreground)
+  flutter_local_notifications: ^17.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/kavach-seed-data.json
+    - assets/google-maps-style.json

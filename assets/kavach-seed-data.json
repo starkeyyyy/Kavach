@@ -1,0 +1,20 @@
+{
+  "zones": [
+    { "geohash": "ttnfw8", "envScore": 82, "communityScore": 78,
+      "trustScore": 79, "color": "green", "reportCount": 1 },
+    { "geohash": "ttnfwb", "envScore": 55, "communityScore": 48,
+      "trustScore": 51, "color": "amber", "reportCount": 3 },
+    { "geohash": "ttnfwc", "envScore": 28, "communityScore": 22,
+      "trustScore": 24, "color": "red",   "reportCount": 7 },
+    { "geohash": "ttnfw9", "envScore": 70, "communityScore": 72,
+      "trustScore": 71, "color": "green", "reportCount": 2 },
+    { "geohash": "ttnfwd", "envScore": 45, "communityScore": 38,
+      "trustScore": 40, "color": "amber", "reportCount": 4 },
+    { "geohash": "ttnfwf", "envScore": 18, "communityScore": 14,
+      "trustScore": 15, "color": "red",   "reportCount": 9 },
+    { "geohash": "ttnfw2", "envScore": 88, "communityScore": 85,
+      "trustScore": 86, "color": "green", "reportCount": 0 },
+    { "geohash": "ttnfw3", "envScore": 60, "communityScore": 55,
+      "trustScore": 57, "color": "amber", "reportCount": 2 }
+  ]
+}

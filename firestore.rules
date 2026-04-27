@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /zones/{geohash} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /reports/{reportId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.keys().hasAll(
+             ['userId','lat','lng','geohash','category','timestamp']);
+      allow update: if request.auth != null
+        && request.resource.data.diff(resource.data)
+             .affectedKeys().hasOnly(['upvotes','downvotes']);
+      allow delete: if false;
+    }
+
+    match /users/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+
+    match /sos_events/{eventId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth.uid == request.resource.data.userId;
+      allow update: if false;
+      allow delete: if false;
+    }
+  }
+}
